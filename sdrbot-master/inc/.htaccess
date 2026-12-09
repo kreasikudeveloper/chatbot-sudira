@@ -1,0 +1,3 @@
+# Blok akses langsung ke folder helper PHP
+Options -Indexes
+Require all denied

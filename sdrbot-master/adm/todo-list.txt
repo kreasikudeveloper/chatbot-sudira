@@ -1,0 +1,22 @@
+Ini adalah folder untuk halaman Dashboard.
+
+Ada 2 tipe user, yaitu:
+1. adm
+   User ini adalah administrator, yang hanya ada 1. User ini yang dapat melakukan pengelolaan:
+   a. User (tabel users)
+      Aksi CRUD untuk users dengan tipe 'usr'.
+   b. Topik (tabel topics)
+      Aksi CRUD untuk topics.
+   c. Pengetahuan (tabel chat_inputs dan chat_responses)
+      Relasi antara chat_inputs dan chat_responses adalah 'one to many'. 
+      Pengelolaan pengetahuan ini meliputi aksi CRUD di mana user dapat menambah pasangan
+      input-response. Setiap 1 input bisa diisi banyak response. 
+      Halaman menampilkan daftar pasangan input-response sesuai topik yang dipilih.
+   d. Ahli
+      Halaman ini berisi pemberian hak kases user tipe 'usr' ke topik tertentu.
+   e. Klien
+      Aksi CRUD untuk tabel clients.
+
+2. usr
+   User ini adalah seorang ahli yang bertugas membuat pengetahuan chat,
+   yaitu CRUD input-response seperti poin c pada user 'adm', tetapi sesuai dengan topik yang diijinkan.

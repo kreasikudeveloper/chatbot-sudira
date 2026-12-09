@@ -1,0 +1,5 @@
+# Izinkan aset publik, tetapi nonaktifkan listing folder
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar|inc)$">
+  Require all denied
+</FilesMatch>

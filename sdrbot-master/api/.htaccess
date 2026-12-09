@@ -1,0 +1,12 @@
+# API endpoint: izinkan hanya index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^index\.php$ - [L]
+RewriteRule . index.php [L]
+</IfModule>
+
+<FilesMatch "^(?i:README\.md)$">
+  Require all denied
+</FilesMatch>

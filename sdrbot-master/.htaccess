@@ -1,0 +1,15 @@
+# Hardening dasar untuk deploy Apache
+Options -Indexes
+ServerSignature Off
+
+# Blok file sensitif / internal
+<FilesMatch "(^\.|\.db$|\.sqlite$|\.sqlite3$|\.sql$|\.log$|\.env$|\.bak$|\.old$|\.ini$|\.dist$|composer\.(json|lock)$|package(-lock)?\.json$)$">
+  Require all denied
+</FilesMatch>
+
+<FilesMatch "^(?i:\.gitignore|README\.md|todo-list\.txt)$">
+  Require all denied
+</FilesMatch>
+
+# Lindungi folder .git bila tidak sengaja ikut ter-upload
+RedirectMatch 404 ^/\.git

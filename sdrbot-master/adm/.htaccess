@@ -1,0 +1,6 @@
+# Dashboard: izinkan halaman dashboard saja, blokir dokumen/skrip lain
+Options -Indexes
+
+<FilesMatch "^(?i:todo-list\.txt)$">
+  Require all denied
+</FilesMatch>
